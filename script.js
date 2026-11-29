@@ -1,4 +1,10 @@
 /* BET CONFIRMATION */
+// ==================================================
+// GAMBA BET - JAVASCRIPT
+// DEMO / PLAY MONEY ONLY
+// ==================================================
+
+const DATA_VERSION = "gambabet-v11";
 
 .bet-confirmation {
     position: fixed;
