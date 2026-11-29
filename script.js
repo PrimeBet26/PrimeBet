@@ -6,9 +6,6 @@
 
 const DATA_VERSION = "gambabet-v12";
 
-// ==================================================
-// ACCOUNT AND APP VARIABLES
-// ==================================================
 
 let balance = 0;
 let bets = [];
