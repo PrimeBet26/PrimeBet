@@ -439,7 +439,7 @@ function loadSport(sport, button) {
     gameSection.innerHTML = `
         <div class="section-heading">
             <h2>🏟️ Games</h2>
-            <span>Demo moneyline</span>
+            <span>Moneyline</span>
         </div>
     `;
 
@@ -484,7 +484,7 @@ function loadSport(sport, button) {
     propSection.innerHTML = `
         <div class="section-heading">
             <h2>🔥 Player &amp; Game Props</h2>
-            <span>Demo markets</span>
+            <span> Markets</span>
         </div>
         <div class="prop-grid"></div>
     `;
@@ -725,7 +725,7 @@ function placeBet() {
 
     if (amount > balance) {
         return alert(
-            "Not enough demo cash. Current balance: " + money(balance)
+            "Not enough  cash. Current balance: " + money(balance)
         );
     }
 
@@ -913,7 +913,7 @@ function renderBets() {
             <div class="empty-bets">
                 <div>📭</div>
                 <h3>No positions yet</h3>
-                <p>Choose a market to create a demo position.</p>
+                <p>Choose a market to create a  position.</p>
             </div>
         `;
     }
@@ -1041,7 +1041,7 @@ function closeDepositMessage() {
 
 function showSupportMessage() {
     window.alert(
-        "GambaBet is a play-money demo. No real-money deposits, withdrawals, or prizes are available."
+        "G"
     );
 }
 
