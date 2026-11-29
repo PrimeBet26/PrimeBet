@@ -1046,6 +1046,9 @@ function showSupportMessage() {
 }
 
 // ==================================================
+window.showPage = showPage;
+window.showDepositMessage = showDepositMessage;
+window.loadSport = loadSport;
 // START THE APP
 // ==================================================
 
