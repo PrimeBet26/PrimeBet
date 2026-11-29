@@ -24,7 +24,7 @@
 
     <button class="deposit-btn" onclick="showDepositMessage()">💰 Deposit</button>
     <button class="deposit-btn" onclick="showDepositMessage()">⬆️ Withdraw</button>
-    <button class="deposit-btn">🆘 Support</button>
+    <button class="deposit-btn" type="button" onclick="showSupportMessage()">🆘 Support</button>
 
     <button class="profile-btn" onclick="showPage('profile')">
         👤 PickTheDog21382
@@ -32,7 +32,7 @@
 
     <div class="balance-box">
         <small>Positions</small>
-        <strong id="positionsBalance">$4,509.23</strong>
+        <strong id="positionsBalance">$4,532.98</strong>
     </div>
 
     <div class="balance-box">
@@ -73,12 +73,12 @@
 
             <div class="profile-info">
                 <span>Balance</span>
-                <strong id="profileBalance">$4,509.23</strong>
+                <strong id="profileBalance">$4,532.98</strong>
             </div>
 
             <div class="profile-info">
                 <span>Bets Placed</span>
-                <strong>27</strong>
+                <strong id="profileBetsCount">2</strong>
             </div>
 
             <div class="profile-info">
@@ -161,12 +161,12 @@
         <div class="market-movers-heading">
             <div>
                 <h2>🔥 MARKET MOVERS</h2>
-                <span>Live market activity</span>
+                <span>Simulated demo market activity</span>
             </div>
 
-            <div class="live-indicator">
+            <div class="live-indicator simulated-indicator">
                 <span></span>
-                LIVE
+                SIMULATED
             </div>
         </div>
 
@@ -256,9 +256,7 @@
                     <button onclick="selectBet('Bitcoin above $125,000', 2.12)">Above $125K <b>2.12x</b></button>
                     <button onclick="selectBet('Bitcoin below $125,000', 1.79)">Below $125K <b>1.79x</b></button>
                 </div>
-            </div>
-
-            <div class="market-card">
+            </div>            <div class="market-card">
                 <small>ETH</small>
                 <h3>Ethereum</h3>
                 <div class="market-buttons">
@@ -517,9 +515,7 @@
         </div>
     </div>
 
-    <!-- ECONOMIC EVENTS -->
-
-    <div class="market-category">
+    <!-- ECONOMIC EVENTS -->    <div class="market-category">
         <h2>🏦 Economic Events</h2>
 
         <div class="market-grid">
@@ -608,17 +604,17 @@
 
                 <p class="politics-description">
                     Counting period: May 1, 2026 – May 31, 2027.
-                    Choose a selection based on the total number of visits during this period. These ranges overlap when the total is 20–24 visits.
+                    Each visit is counted once. The two outcomes are mutually exclusive: fewer than 20 visits (0–19), or 20 or more visits.
                 </p>
 
                 <div class="market-buttons">
-                    <button onclick="selectBet('Trump visits Mar-a-Lago 20+ times (May 2026–May 2027)', 2.10)">
-                        <span>20+ visits</span>
+                    <button onclick="selectBet('Trump visits Mar-a-Lago 20 or more times (May 2026–May 2027)', 2.10)">
+                        <span>20 or more visits</span>
                         <b>2.10x</b>
                     </button>
 
-                    <button onclick="selectBet('Trump visits Mar-a-Lago under 25 times (May 2026–May 2027)', 1.90)">
-                        <span>Under 25 visits</span>
+                    <button onclick="selectBet('Trump visits Mar-a-Lago fewer than 20 times (May 2026–May 2027)', 1.90)">
+                        <span>0–19 visits</span>
                         <b>1.90x</b>
                     </button>
                 </div>
