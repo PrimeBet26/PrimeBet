@@ -1,4 +1,3 @@
-
 /* GAMBA BET - MATCHED STYLESHEET */
 
 :root {
@@ -677,9 +676,7 @@ main {
 .place-bet:hover {
     filter: brightness(1.1);
     transform: translateY(-1px);
-}
-
-/* BET CONFIRMATION */
+}/* BET CONFIRMATION */
 
 .bet-confirmation {
     position: fixed;
@@ -1197,4 +1194,16 @@ main {
     .balance-box {
         min-width: 80px;
     }
+}
+
+/* SIMULATED MARKET STATUS - NOT A LIVE DATA FEED */
+
+.simulated-indicator {
+    color: var(--orange);
+}
+
+.simulated-indicator span {
+    background: var(--orange);
+    box-shadow: none;
+    animation: none;
 }
